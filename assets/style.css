@@ -325,3 +325,5 @@ footer .cols{grid-template-columns:1fr}
 .trustbar{flex-wrap:nowrap !important}
 .trustbar div{flex:0 0 auto !important;width:auto;white-space:nowrap;align-self:flex-start}
 @media(max-width:620px){.trustbar div{flex:1 1 0 !important;white-space:normal}}
+.hero.slider .trustbar{display:flex !important;grid-template-columns:none;padding:0 24px !important;gap:14px}
+@media(max-width:620px){.hero.slider .trustbar{padding:0 14px !important;gap:8px}}
