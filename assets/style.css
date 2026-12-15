@@ -327,3 +327,10 @@ footer .cols{grid-template-columns:1fr}
 @media(max-width:620px){.trustbar div{flex:1 1 0 !important;white-space:normal}}
 .hero.slider .trustbar{display:flex !important;grid-template-columns:none;padding:0 24px !important;gap:14px}
 @media(max-width:620px){.hero.slider .trustbar{padding:0 14px !important;gap:8px}}
+@media(max-width:620px){
+.nav{gap:10px;height:66px}
+.logo{font-size:20px;white-space:nowrap;gap:8px}.logo small{display:none}.mark{width:38px;height:38px}
+.hbtns .btn.sm{padding:8px 12px;font-size:12.5px;white-space:nowrap;box-shadow:none}
+.top .sep:first-child span:nth-child(2){display:none}
+.fab{width:50px;height:50px;font-size:26px;bottom:16px;inset-inline-start:14px}
+}
