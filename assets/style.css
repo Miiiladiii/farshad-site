@@ -322,3 +322,6 @@ footer .cols{grid-template-columns:1fr}
 .trustbar div{pointer-events:auto}
 @media(max-width:1060px){.trustbar{margin-bottom:78px}}
 @media(max-width:620px){.trustbar{margin-bottom:74px;padding:0 14px}}
+.trustbar{flex-wrap:nowrap !important}
+.trustbar div{flex:0 0 auto !important;width:auto;white-space:nowrap;align-self:flex-start}
+@media(max-width:620px){.trustbar div{flex:1 1 0 !important;white-space:normal}}
